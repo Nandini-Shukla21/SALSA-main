@@ -1,0 +1,20 @@
+activation: swiglu
+use_rope: true
+rms_norm_eps: 1.0e-6
+dropout: 0.1
+attention_dropout: 0.1
+optimizer: adamw,lr=0.00001,weight_decay=0.01
+warmup_updates: 8000
+min_lr: 1.0e-7
+gradient_checkpointing: false
+seed: 0
+deterministic: true
+
+# Legacy Universal Transformer settings are accepted but ignored by Modern SALSA.
+enc_loops: 1
+dec_loops: 1
+gated: false
+enc_gated: false
+dec_gated: false
+enc_act: false
+dec_act: false

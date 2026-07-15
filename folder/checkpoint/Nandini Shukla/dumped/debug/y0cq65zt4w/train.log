@@ -1,0 +1,253 @@
+INFO - 07/14/26 12:44:05 - 0:00:00 - ============ Initialized logger ============
+INFO - 07/14/26 12:44:05 - 0:00:00 - K: 1
+                                     N: 30
+                                     Q: 251
+                                     absolute_position_embeddings: False
+                                     accumulate_gradients: 1
+                                     act_ponder_coupling: 0.05
+                                     act_threshold: 0.01
+                                     activation: swiglu
+                                     amp: -1
+                                     attention_dropout: 0
+                                     balanced_base: False
+                                     batch_load: False
+                                     batch_size: 128
+                                     batch_size_eval: 64
+                                     beam_early_stopping: True
+                                     beam_eval: True
+                                     beam_eval_train: 0
+                                     beam_length_penalty: 1
+                                     beam_size: 1
+                                     clip_grad_norm: 5
+                                     command: python train.py --cpu True --exp_id "y0cq65zt4w"
+                                     config: 
+                                     correctQ: False
+                                     cpu: True
+                                     debug: False
+                                     debug_slurm: False
+                                     dec_act: False
+                                     dec_emb_dim: 512
+                                     dec_gated: False
+                                     dec_loop_idx: 1
+                                     dec_loops: 8
+                                     density: 0
+                                     deterministic: True
+                                     dropout: 0
+                                     dump_path: checkpoint\Nandini Shukla\dumped\debug\y0cq65zt4w
+                                     enc_act: False
+                                     enc_emb_dim: 1024
+                                     enc_gated: False
+                                     enc_loop_idx: 1
+                                     enc_loops: 2
+                                     env_base_seed: 0
+                                     env_name: lattice
+                                     epoch_size: 300000
+                                     error: True
+                                     eval_data: 
+                                     eval_from_exp: 
+                                     eval_only: False
+                                     eval_size: 1000
+                                     eval_verbose: 0
+                                     eval_verbose_print: False
+                                     exp_id: y0cq65zt4w
+                                     exp_name: debug
+                                     export_data: False
+                                     ffn_hidden_dim: 0
+                                     fp16: False
+                                     freeze_embeddings: False
+                                     gated: True
+                                     gelu_activation: False
+                                     generator: uniform
+                                     global_rank: 0
+                                     gradient_checkpointing: False
+                                     hamming: 3
+                                     input_int_base: 81
+                                     is_master: True
+                                     is_slurm_job: False
+                                     local_rank: 0
+                                     master_port: -1
+                                     maxQ_prob: 0
+                                     max_epoch: 100000
+                                     max_len: 512
+                                     max_output_len: 512
+                                     min_lr: 1e-07
+                                     multi_gpu: False
+                                     multi_node: False
+                                     n_dec_heads: 4
+                                     n_dec_hidden_layers: 1
+                                     n_dec_layers: 2
+                                     n_enc_heads: 16
+                                     n_enc_hidden_layers: 1
+                                     n_enc_layers: 2
+                                     n_gpu_per_node: 1
+                                     n_nodes: 1
+                                     no_separator: True
+                                     node_id: 0
+                                     norm_attention: False
+                                     num_reuse_samples: 10000
+                                     num_workers: 0
+                                     nvidia_apex: False
+                                     operation: circ_rlwe
+                                     optimizer: adamw,lr=0.00001,weight_decay=0.01
+                                     output_int_base: 81
+                                     percQ_bound: 1.0
+                                     reload_checkpoint: 
+                                     reload_data: 
+                                     reload_model: 
+                                     reload_size: -1
+                                     reuse: True
+                                     rms_norm_eps: 1e-06
+                                     rope_base: 10000.0
+                                     save_periodic: 0
+                                     scalar_gate: False
+                                     secret: 71
+                                     secret_stop: True
+                                     secrettype: b
+                                     seed: 0
+                                     share_inout_emb: False
+                                     sigma: 3
+                                     sinusoidal_embeddings: False
+                                     sparsity: 0.5
+                                     stopping_criterion: _valid_lattice_xe_loss,1,75
+                                     tasks: lattice
+                                     times_reused: 10
+                                     use_rope: True
+                                     validation_metrics: _valid_lattice_xe_loss
+                                     warmup_updates: 8000
+                                     weight_decay: 0.01
+                                     weighted_loss: False
+                                     windows: True
+                                     world_size: 1
+                                     xav_init: False
+INFO - 07/14/26 12:44:05 - 0:00:00 - The experiment will be stored in checkpoint\Nandini Shukla\dumped\debug\y0cq65zt4w
+                                     
+INFO - 07/14/26 12:44:05 - 0:00:00 - Running command: python train.py --cpu True
+
+WARNING - 07/14/26 12:44:06 - 0:00:01 - CUDA is not available; running on CPU.
+INFO - 07/14/26 12:44:06 - 0:00:01 - secrets: [array([1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+                                            0, 0, 0, 0, 0, 0, 1, 0])]
+INFO - 07/14/26 12:44:06 - 0:00:01 - vocabulary: 86 words
+INFO - 07/14/26 12:44:06 - 0:00:01 - words: {'<s>': 0, '</s>': 1, '<pad>': 2, '|': 3, '+': 4, '0': 5, '1': 6, '10': 7, '11': 8, '12': 9, '13': 10, '14': 11, '15': 12, '16': 13, '17': 14, '18': 15, '19': 16, '2': 17, '20': 18, '21': 19, '22': 20, '23': 21, '24': 22, '25': 23, '26': 24, '27': 25, '28': 26, '29': 27, '3': 28, '30': 29, '31': 30, '32': 31, '33': 32, '34': 33, '35': 34, '36': 35, '37': 36, '38': 37, '39': 38, '4': 39, '40': 40, '41': 41, '42': 42, '43': 43, '44': 44, '45': 45, '46': 46, '47': 47, '48': 48, '49': 49, '5': 50, '50': 51, '51': 52, '52': 53, '53': 54, '54': 55, '55': 56, '56': 57, '57': 58, '58': 59, '59': 60, '6': 61, '60': 62, '61': 63, '62': 64, '63': 65, '64': 66, '65': 67, '66': 68, '67': 69, '68': 70, '69': 71, '7': 72, '70': 73, '71': 74, '72': 75, '73': 76, '74': 77, '75': 78, '76': 79, '77': 80, '78': 81, '79': 82, '8': 83, '80': 84, '9': 85}
+INFO - 07/14/26 12:44:06 - 0:00:01 - Training tasks: lattice
+DEBUG - 07/14/26 12:44:07 - 0:00:02 - TransformerModel(
+                                        (position_embeddings): Embedding(4096, 1024)
+                                        (embeddings): Embedding(86, 1024, padding_idx=1)
+                                        (layer_norm_emb): RMSNorm()
+                                        (layers): ModuleList(
+                                          (0-1): 2 x TransformerLayer(
+                                            (dropout): Dropout(p=0, inplace=False)
+                                            (self_attn_norm): RMSNorm()
+                                            (self_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (k_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (v_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (out_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (rope): RotaryEmbedding()
+                                            )
+                                            (ffn_norm): RMSNorm()
+                                            (ffn): FeedForward(
+                                              (w1): Linear(in_features=1024, out_features=8192, bias=True)
+                                              (act): SwiGLU()
+                                              (w2): Linear(in_features=4096, out_features=1024, bias=True)
+                                              (dropout): Dropout(p=0, inplace=False)
+                                            )
+                                          )
+                                        )
+                                      ): TransformerModel(
+                                        (position_embeddings): Embedding(4096, 1024)
+                                        (embeddings): Embedding(86, 1024, padding_idx=1)
+                                        (layer_norm_emb): RMSNorm()
+                                        (layers): ModuleList(
+                                          (0-1): 2 x TransformerLayer(
+                                            (dropout): Dropout(p=0, inplace=False)
+                                            (self_attn_norm): RMSNorm()
+                                            (self_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (k_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (v_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (out_lin): Linear(in_features=1024, out_features=1024, bias=True)
+                                              (rope): RotaryEmbedding()
+                                            )
+                                            (ffn_norm): RMSNorm()
+                                            (ffn): FeedForward(
+                                              (w1): Linear(in_features=1024, out_features=8192, bias=True)
+                                              (act): SwiGLU()
+                                              (w2): Linear(in_features=4096, out_features=1024, bias=True)
+                                              (dropout): Dropout(p=0, inplace=False)
+                                            )
+                                          )
+                                        )
+                                      )
+DEBUG - 07/14/26 12:44:07 - 0:00:02 - TransformerModel(
+                                        (position_embeddings): Embedding(4096, 512)
+                                        (embeddings): Embedding(86, 512, padding_idx=1)
+                                        (layer_norm_emb): RMSNorm()
+                                        (layers): ModuleList(
+                                          (0-1): 2 x TransformerLayer(
+                                            (dropout): Dropout(p=0, inplace=False)
+                                            (self_attn_norm): RMSNorm()
+                                            (self_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (k_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (v_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (out_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (rope): RotaryEmbedding()
+                                            )
+                                            (cross_attn_norm): RMSNorm()
+                                            (cross_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (k_lin): Linear(in_features=1024, out_features=512, bias=True)
+                                              (v_lin): Linear(in_features=1024, out_features=512, bias=True)
+                                              (out_lin): Linear(in_features=512, out_features=512, bias=True)
+                                            )
+                                            (ffn_norm): RMSNorm()
+                                            (ffn): FeedForward(
+                                              (w1): Linear(in_features=512, out_features=4096, bias=True)
+                                              (act): SwiGLU()
+                                              (w2): Linear(in_features=2048, out_features=512, bias=True)
+                                              (dropout): Dropout(p=0, inplace=False)
+                                            )
+                                          )
+                                        )
+                                        (proj): Linear(in_features=512, out_features=86, bias=True)
+                                      ): TransformerModel(
+                                        (position_embeddings): Embedding(4096, 512)
+                                        (embeddings): Embedding(86, 512, padding_idx=1)
+                                        (layer_norm_emb): RMSNorm()
+                                        (layers): ModuleList(
+                                          (0-1): 2 x TransformerLayer(
+                                            (dropout): Dropout(p=0, inplace=False)
+                                            (self_attn_norm): RMSNorm()
+                                            (self_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (k_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (v_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (out_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (rope): RotaryEmbedding()
+                                            )
+                                            (cross_attn_norm): RMSNorm()
+                                            (cross_attention): ModernMultiHeadAttention(
+                                              (q_lin): Linear(in_features=512, out_features=512, bias=True)
+                                              (k_lin): Linear(in_features=1024, out_features=512, bias=True)
+                                              (v_lin): Linear(in_features=1024, out_features=512, bias=True)
+                                              (out_lin): Linear(in_features=512, out_features=512, bias=True)
+                                            )
+                                            (ffn_norm): RMSNorm()
+                                            (ffn): FeedForward(
+                                              (w1): Linear(in_features=512, out_features=4096, bias=True)
+                                              (act): SwiGLU()
+                                              (w2): Linear(in_features=2048, out_features=512, bias=True)
+                                              (dropout): Dropout(p=0, inplace=False)
+                                            )
+                                          )
+                                        )
+                                        (proj): Linear(in_features=512, out_features=86, bias=True)
+                                      )
+INFO - 07/14/26 12:44:07 - 0:00:02 - Number of parameters (encoder): 37868544
+INFO - 07/14/26 12:44:07 - 0:00:02 - Number of parameters (decoder): 13740630
+INFO - 07/14/26 12:44:07 - 0:00:02 - Found 82 parameters in model.
+INFO - 07/14/26 12:44:07 - 0:00:02 - Optimizer: <class 'torch.optim.adamw.AdamW'>
+INFO - 07/14/26 12:44:07 - 0:00:02 - Scheduler: <class 'torch.optim.lr_scheduler.SequentialLR'>
+INFO - 07/14/26 12:44:07 - 0:00:02 - Creating train iterator for lattice ...
+INFO - 07/14/26 12:44:07 - 0:00:02 - ============ Starting epoch 0 ... ============
+INFO - 07/14/26 12:44:07 - 0:00:02 - Initialized random generator for worker 0, with seed [0, 0, 0] (base seed=0).
